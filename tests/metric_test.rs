@@ -140,5 +140,8 @@ fn multiplication_is_invariant_under_scale_conversion() {
     let direct: FloatMetric<f64, Giga> = mega * kilo;
     let converted: FloatMetric<f64, Mega> = mega.to::<Kilo>() * kilo;
 
-    assert_eq!(direct.to::<One>().raw_value(), converted.to::<One>().raw_value());
+    assert_eq!(
+        direct.to::<One>().raw_value(),
+        converted.to::<One>().raw_value()
+    );
 }

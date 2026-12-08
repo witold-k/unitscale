@@ -4,8 +4,8 @@
 use std::marker::PhantomData;
 use std::ops::{Add, Div, Mul, Neg, Sub};
 
-use num_traits::cast::AsPrimitive;
 use num_traits::Float;
+use num_traits::cast::AsPrimitive;
 
 pub trait AngleScale: Copy + Clone + Default + 'static {
     const TO_RAD: f64;

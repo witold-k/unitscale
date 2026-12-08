@@ -5,8 +5,8 @@ use std::fmt::Display;
 use std::marker::PhantomData;
 use std::ops::{Add, Div, Mul, Neg, Sub};
 
-use num_traits::cast::AsPrimitive;
 use num_traits::Float;
+use num_traits::cast::AsPrimitive;
 
 use crate::metricscale::{MetricScale, One, ScaleDiv, ScaleMul};
 
